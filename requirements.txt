@@ -1,0 +1,17 @@
+# Combined requirements for all demos (LangChain, LangGraph, CrewAI)
+# Install: pip install -r requirements.txt
+# Then run: python LangChain/demo.py  python LangGraph/demo.py  python CrewAI/demo.py
+
+# LangChain
+langchain>=0.3.0
+langchain-aws>=0.2.0
+langchain-core>=0.3.0
+
+# LangGraph
+langgraph>=0.2.0
+
+# CrewAI
+crewai[bedrock]>=0.80.0
+
+# AWS
+boto3>=1.35.0

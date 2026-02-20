@@ -1,0 +1,9 @@
+# LangChain v1.2 demo - Kimi K2.5 on AWS Bedrock
+langchain>=1.2.0
+langchain-aws>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+boto3>=1.35.0
+
+# Demo 4: DuckDuckGo search (langchain_community expects the 'ddgs' package)
+ddgs>=1.0.0
